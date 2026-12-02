@@ -52,6 +52,10 @@ checking the load command and buttons before building.
 
 Recompiled games running as Windows programs:
 
+| Rygar | Roland in the Caves |
+|---|---|
+| ![Rygar loading screen running as a Windows .exe](docs/rygar.png) | ![Roland in the Caves running as a Windows .exe](docs/roland.png) |
+
 | Harrier Attack! | Golden Axe (2 disks) |
 |---|---|
 | ![Harrier Attack running as a Windows .exe](docs/harrier.png) | ![Golden Axe player select running as a Windows .exe](docs/goldenaxe.png) |
