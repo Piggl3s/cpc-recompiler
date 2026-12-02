@@ -47,6 +47,14 @@ pacman -S switch-dev switch-sdl2
 **Test run** plays the game straight away in the interpreter, which is handy for
 checking the load command and buttons before building.
 
+## Screenshots
+
+Recompiled games running as Windows programs:
+
+| Harrier Attack! | Golden Axe (2 disks) |
+|---|---|
+| ![Harrier Attack running as a Windows .exe](docs/harrier.png) | ![Golden Axe player select running as a Windows .exe](docs/goldenaxe.png) |
+
 ## Features
 
 - Real CPC 464 behaviour: Z80 with exact timings, Gate Array, CRTC, PPI,
