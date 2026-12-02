@@ -5,6 +5,15 @@ roms/os464.rom     CPC 464 firmware (operating system)
 roms/basic1-0.rom  Locomotive BASIC 1.0
 roms/amsdos.rom    AMSDOS disk operating system
 
+Source: taken unmodified from the CPCSyntaxError emulator project,
+https://github.com/WacKEDmaN/CPCSyntaxError (roms/ folder). These are the
+standard dumps of the original chips:
+
+  file           size    CRC32     MD5
+  os464.rom      16384   815752df  a175623be3162846c46eae2ca1723031
+  basic1-0.rom   16384   7d9a3bac  f7f3b668537b135dd42195e76c5d490e
+  amsdos.rom     16384   1fe22ecd  25629dfe870d097469c217b95fdc1c95
+
 These ROM images are included unmodified, and are also built into
 CPCRecompiler.exe and the games it produces. They are not covered by the
 project's MIT licence.
