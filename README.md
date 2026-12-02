@@ -11,6 +11,7 @@ code into C, which is then compiled to native code. Anything the trace didn't
 see still runs through a built-in Z80 interpreter, so the game is never
 missing code.
 
+<p align="center"><img src="docs/builder.png" alt="The CPC 464 Recompiler builder window" width="600"></p>
 
 ## Download
 
