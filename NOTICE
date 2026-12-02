@@ -1,0 +1,20 @@
+Amstrad CPC ROMs
+================
+
+roms/os464.rom     CPC 464 firmware (operating system)
+roms/basic1-0.rom  Locomotive BASIC 1.0
+roms/amsdos.rom    AMSDOS disk operating system
+
+These ROM images are included unmodified, and are also built into
+CPCRecompiler.exe and the games it produces. They are not covered by the
+project's MIT licence.
+
+Amstrad have kindly given their permission for the redistribution of their
+copyrighted material but retain that copyright.
+
+Parts of the CPC firmware and BASIC are copyright Locomotive Software.
+
+Background: Amstrad plc (Cliff Lawson, 1999) gave permission for the CPC and
+Spectrum ROMs to be redistributed, e.g. with emulators, provided the copyright
+messages are not changed and the statement above is included, and that the
+copyrighted parts are not charged for.
