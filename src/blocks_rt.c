@@ -18,9 +18,10 @@ static int exec(void) {
     while (i >= 0) {
         Ent *e = &ent[i];
         if (src != SRC_RAM) { blk_hits++; e->d->fn(e->d->entry); return 1; }
-        uint8_t p0 = (uint8_t)(pc >> 8), p1 = (uint8_t)((pc + e->d->len - 1) >> 8);
+        uint16_t st = e->d->start;
+        uint8_t p0 = (uint8_t)(st >> 8), p1 = (uint8_t)((st + e->d->len - 1) >> 8);
         if (e->ok < 0 || pgen[p0] != e->g0 || pgen[p1] != e->g1) {
-            e->ok = (int8_t)(memcmp(rd_map[pc >> 14] + (pc & 0x3FFF), e->bytes, e->d->len) == 0);
+            e->ok = (int8_t)(memcmp(rd_map[st >> 14] + (st & 0x3FFF), e->bytes, e->d->len) == 0);
             e->g0 = pgen[p0]; e->g1 = pgen[p1];
         }
         if (e->ok) { blk_hits++; e->d->fn(e->d->entry); return 1; }

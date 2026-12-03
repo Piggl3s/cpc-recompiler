@@ -273,7 +273,7 @@ int rc_emit(const char *dir, int per_file) {
             int p = blk[i].addr; int endb = blk[i].addr + blk[i].len, k = 0;
             while (p < endb) {
                 ZIns z; z80_decode(fetch_bytes, &c, (uint16_t)p, &z);
-                fprintf(f, "{0x%04X,%u,%u,%u,%d,b%d},\n", p, blk[i].src, (unsigned)(endb - p), (unsigned)(boff + (p - blk[i].addr)), k, i);
+                fprintf(f, "{0x%04X,%u,%u,0x%04X,%u,%d,b%d},\n", p, blk[i].src, (unsigned)blk[i].len, blk[i].addr, (unsigned)boff, k, i);
                 p += z.len; k++; nent++;
             }
             boff += blk[i].len;

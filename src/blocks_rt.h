@@ -5,9 +5,11 @@
 #include "z80.h"
 
 typedef struct {
-    uint16_t addr;
-    uint8_t src, len;
-    uint32_t bytes;          /* offset into the part's byte pool */
+    uint16_t addr;           /* this entry point */
+    uint8_t src, len;        /* the whole block's length */
+    uint16_t start;          /* where the block begins: all of it is checked, whatever the entry point,
+                                because loops inside the block can jump back before the entry */
+    uint32_t bytes;          /* offset of the block's first byte in the part's byte pool */
     int entry;               /* instruction index inside the block function */
     void (*fn)(int);
 } BlockDesc;
